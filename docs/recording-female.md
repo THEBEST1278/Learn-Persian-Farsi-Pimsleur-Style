@@ -11,9 +11,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Persian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
 | `d2617aae63` | سلام! | salaam! | hello |  |
-| `bb08a8b1b6` | اسمِ من مریمه. | esme man maryame. | my name is {Reza/Maryam} |  |
-| `a82d8aeed5` | اسمِ | esme | example in the note for: my name is {Reza/Maryam} |  |
-| `aa7099e278` | من | man | example in the note for: my name is {Reza/Maryam} |  |
+| `bb08a8b1b6` | اسمِ من مریمه. | esme man maryame. | my name is Maryam |  |
+| `a82d8aeed5` | اسمِ | esme | example in the note for: my name is Maryam |  |
+| `aa7099e278` | من | man | example in the note for: my name is Maryam |  |
 | `619aa85966` | اسمِ شما چیه؟ | esme shomaa cheeye? | what's your name? (politely) |  |
 | `cb7b24e814` | چیه؟ | cheeye? | part of: what's your name? (politely) |  |
 | `06b7a1b1dd` | شما | shomaa | example in the note for: what's your name? (politely) |  |
@@ -46,8 +46,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fefbf343ae` | شب بخیر. | shab bekheyr. | good night |  |
 | `1c99bf5a77` | شب | shab | example in the note for: good night |  |
 | `1d959bb273` | سلام! صبح بخیر. | salaam! sobh bekheyr. | conversation: Hello! Good morning. |  |
-| `5b8dcc54a6` | سلام! اسمِ من مریمه. اسمِ شما چیه؟ | salaam! esme man maryame. esme shomaa cheeye? | conversation: Hello! My name is {Reza/Maryam}. What's your name? |  |
-| `72e44718e2` | اسمِ من ساراست. خوشوقتم. | esme man saaraast. khoshvaghtam. | conversation: My name is {Arash/Sara}. Nice to meet you. |  |
+| `5b8dcc54a6` | سلام! اسمِ من مریمه. اسمِ شما چیه؟ | salaam! esme man maryame. esme shomaa cheeye? | conversation: Hello! My name is Maryam. What's your name? |  |
+| `72e44718e2` | اسمِ من ساراست. خوشوقتم. | esme man saaraast. khoshvaghtam. | conversation: My name is Sara. Nice to meet you. |  |
 | `34e32e3192` | خوبم، ممنون. شما چطور؟ | khoobam, mamnoon. shomaa chetor? | conversation: I'm fine, thank you. And you? |  |
 | `7f83b61cfb` | منم خوبم. می‌بینمتون! | manam khoobam. meebeenametoon! | conversation: I'm fine too. See you later! |  |
 | `37f10ce606` | خداحافظ! | khodaahaafez! | conversation: Goodbye! |  |
@@ -746,7 +746,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `46b7aa9a37` | باشه، پس خداحافظ. | baashe, pas khodaahaafez. | OK, goodbye then |  |
 | `64302b8648` | پس خداحافظ. | pas khodaahaafez. | part of: OK, goodbye then |  |
 | `ac38aab442` | سلام، می‌شه با سارا صحبت کنم؟ | salaam, meeshe baa saaraa sohbat konam? | conversation: Hello, can I speak to Sara? |  |
-| `564b0bb487` | من مریمم، دوستش. | man maryamam, doostesh. | conversation: I'm {Reza/Maryam}, her friend. |  |
+| `564b0bb487` | من مریمم، دوستش. | man maryamam, doostesh. | conversation: I'm Maryam, her friend. |  |
 | `6b7017ed35` | یه لحظه، لطفاً. سارا خونه نیست. | ye lahze, lotfan. saaraa khoone neest. | conversation: One moment, please. Sara isn't home. |  |
 | `dba3190a3b` | باشه، بعداً زنگ می‌زنم. | baashe, ba'dan zang meezanam. | conversation: OK, I'll call later. |  |
 | `3fc937a9f1` | باشه، خداحافظ. | baashe, khodaahaafez. | conversation: OK, goodbye. |  |

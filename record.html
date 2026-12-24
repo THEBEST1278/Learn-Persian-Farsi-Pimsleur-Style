@@ -109,7 +109,7 @@
     let db = null;
     const dbReady = new Promise(res => {
       try {
-        const r = indexedDB.open('arabic-recordings', 1);
+        const r = indexedDB.open('persian-recordings', 1);
         r.onupgradeneeded = () => r.result.createObjectStore('rec');
         r.onsuccess = () => { db = r.result; res(); };
         r.onerror = () => res();

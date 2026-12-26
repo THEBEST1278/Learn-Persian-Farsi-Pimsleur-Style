@@ -724,7 +724,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Persian | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `c98502c3f6` | الو؟ | aloo? | hello? (on the phone) |  |
+| `c98502c3f6` | الو؟ | alo? | hello? (on the phone) |  |
 | `7399e7cbea` | شما؟ | shomaa? | who is it? (politely) |  |
 | `3ee8904605` | می‌شه با سارا صحبت کنم؟ | meeshe baa saaraa sohbat konam? | can I speak to Sara? |  |
 | `53edc85517` | با سارا صحبت کنم؟ | baa saaraa sohbat konam? | part of: can I speak to Sara? |  |

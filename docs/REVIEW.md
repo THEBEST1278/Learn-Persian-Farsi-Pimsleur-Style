@@ -37,7 +37,7 @@ These are the things the author is least sure of:
 
 | What | Question |
 |---|---|
-| the voices and و | The guide writes *o* for و, and (*noon o paneer*), as people say it. Do the voices say *o* or the careful *va*? |
+| the voices and و | The guide writes *o* for و, and (*noon o paneer*), as people say it. The voices are given اُ so that they say *o*, not the careful *va*: does it sound natural? |
 | the voices and spoken forms | Farid and Dilara (fa-IR) learned mostly from written Persian. Where do they stumble over خونه‌مون, چندشنبه‌ست, جاتون? |
 | the guide | *gh* for both غ and ق, *ee* for ی, *ey* in *kheylee*, *now'e* for نوئه, *sheesh* for شش, *hendestoon*: is that how you would teach them? |
 | Unit 24, Faith | Written for Christians and Muslims in Iran, and for guests of both: خدا خیرت بده, ایمان دارم, کتابِ مقدس, عیسی مسیح, عیدِ پاک. Fair to everyone, and the words Iranian Christians use? |
@@ -52,3 +52,10 @@ These are the things the author is least sure of:
 | بنی آدم | Saadi's lines: the text here has یک پیکرند; many print یکدیگرند. Which would you teach? |
 | یوسفِ گمگشته | Hafez's two lines: right to the letter? |
 | خداوند شبانِ من است | Psalm 23 in the old Persian Bible, from memory: please check it against a printed copy. |
+
+## Spellings for the voices
+
+Every recording was compared with the guide. About 25 words came out wrong in both voices, mostly a short vowel guessed
+wrong (*mano* for منو *menoo*, *sepele* for سه پله *se pole*, *midoon* for میدون *meydoon*). The voices get those words with
+the vowel marked, or spelled as said; the screen keeps the normal spelling. The list is `SAY` in
+[tools/fa.py](../tools/fa.py). Still not quite right: تند *tond* and روبه‌رو *rooberoo*, good ones for a native recording.

@@ -29,7 +29,7 @@
 احمدی ahmadee, اداره edaare, اداره‌ی edaareye, ارزون arzoon, ارزونه arzoone, ارزون‌تر arzoontar,
 ارزون‌تره arzoontare, از az, است ast, استراحت esteraahat, اسم esm, اسمت esmet, اسمش esmesh, اشتباه eshtebaah,
 اشتباهه eshtebaahe, اشتباهی eshtebaahee, اشکالی eshkaalee, اصفهان esfahaan, اصفهانم esfahaanam, اعضایِ a'zaaye,
-الان alaan, الف alef, الله allaah, الو aloo, امروز emrooz, امسال emsaal, امشب emshab, امید omeed,
+الان alaan, الف alef, الله allaah, الو alo, امروز emrooz, امسال emsaal, امشب emshab, امید omeed,
 امیدوارم omeedvaaram, انگلیسی engeleesee, ان‌شاءالله enshaa'allaah, اهلِ ahle, اورژانس oorzhaans, اول avval,
 اولین avvaleen, اومد oomad, اومدم oomadam, اومدین oomadeen, اون oon, اونجا oonjaa, اونجاست oonjaast, اونو oono,
 اگه age, ای ey, ایران eeraan, ایرانم eeraanam, ایرانی eeraanee, ایرانیه eeraaneeye, ایستگاه eestgaah,

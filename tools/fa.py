@@ -27,6 +27,38 @@ def word_key(text, start, end):
     return re.sub(f'[^{LETTERS}]', '', norm(text[start:end]))
 
 
+# Words the voices read wrong, spelled so that they come out as people say them in Tehran: Persian leaves the
+# short vowels out, and the voices guess some of them wrong (mano for menu, sepele for se pole) or read the
+# bookish form (va for o, and). Only the voices see these; the screen keeps the normal spelling.
+SAY = {
+    'و': 'اُ',
+    'توئه': 'تُعِه',
+    'نوئه': 'نُوِه',
+    'کنعان': 'کَنعان',
+    'پله': 'پُله',
+    'متل': 'مَطَل',
+    'مرتع‌های': 'مَرتَع‌های',
+    'تند': 'تُند',
+    'منو': 'مِنُو',
+    'سینما': 'سینِما',
+    'کِرِم': 'کِرِمْ',
+    'زبر': 'زِبَر',
+    'سکو': 'سَکو',
+    'بلدم': 'بَلَدَم',
+    'بلدین': 'بَلَدین',
+    'یهو': 'یِهُو',
+    'میل': 'مِیل',
+    'میدون': 'مِیدون',
+    'پستون': 'پِستون',
+    'گرونه': 'گِرونه',
+    'ربع': 'رُبْ',
+    'روبه‌رو': 'روبِرُو',
+    'دوستت': 'دوسِتْ',
+    'قصه': 'قِصِّه',
+    'قصه‌ی': 'قِصّه‌ی',
+}
+
+
 def tts(text):
-    """What the voices are given: the text as it is."""
-    return text
+    """What the voices are given: the same words in the same order, those in SAY spelled as they are said."""
+    return WORD_RE.sub(lambda m: SAY.get(norm(m.group(0)), m.group(0)), text)

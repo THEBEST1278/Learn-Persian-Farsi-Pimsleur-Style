@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1136 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1167 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -793,7 +793,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5ca9f6aa3c` | براتون دعا می‌کنم. | baraatoon do'aa meekonam. | I'll pray for you |  |
 | `1e78ca5788` | دعا می‌کنم. | do'aa meekonam. | part of: I'll pray for you |  |
 | `f3d518b7a1` | دعا | do'aa | example in the note for: I'll pray for you |  |
-| `fb9892f278` | خدا رو شکر. | khodaa ro shekar. | thank God |  |
+| `fb9892f278` | خدا رو شکر. | khodaa ro shokr. | thank God |  |
 | `aebc238ca1` | ایشالا. | eeshaalaa. | God willing |  |
 | `adb926ceeb` | یکشنبه‌ها می‌رم کلیسا. | yekshanbehaa meeram keleesaa. | I go to church on Sundays |  |
 | `3f44383200` | می‌رم کلیسا. | meeram keleesaa. | part of: I go to church on Sundays |  |
@@ -1331,3 +1331,39 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `52c675db7d` | بچّه | bachche | example for بّ: a child |  |
 | `e6b33cc5ba` | تنوین | tanveen | name of ـاً (letter) |  |
 | `aa09671e4b` | لطفاً | lotfan | example for ـاً: please |  |
+
+## Short texts
+
+| File name | Persian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `fc30c6605b` | باز | baaz | Signs in town: Open |  |
+| `5cba0d24cc` | امروز بسته‌ست | emrooz bastast | Signs in town: Closed today |  |
+| `bb3932300e` | خروجی | khoroojee | Signs in town: Exit |  |
+| `3022b4d17c` | دستشویی | dastshooyee | Signs in town: Toilet |  |
+| `1bd2cbf1eb` | سلام! اسمِ من مریمه. | salaam! esme man maryame. | Maryam introduces herself: Hello! My name is Maryam. |  |
+| `719e234d1f` | توی تهران زندگی می‌کنم. | tooye tehraan zendegee meekonam. | Maryam introduces herself: I live in Tehran. |  |
+| `0971ef4bf7` | سی سالمه و معلمم. | see saalame o mo'allemam. | Maryam introduces herself: I'm thirty, and I'm a teacher. |  |
+| `99f1d826b3` | متأهلم و دو تا بچه دارم. | mote'ahhelam o do taa bachche daaram. | Maryam introduces herself: I'm married and I have two children. |  |
+| `71ba3f4550` | لطفاً برو بازار. | lotfan boro baazaar. | A shopping list: Please go to the market. |  |
+| `62b9e29107` | نون و شیر و تخم‌مرغ لازم داریم. | noon o sheer o tokhmemorgh laazem daareem. | A shopping list: We need bread, milk and eggs. |  |
+| `4785a71937` | و یه کیلو گوجه. | o ye keeloo goje. | A shopping list: And a kilo of tomatoes. |  |
+| `d72b530ad0` | ماهی نخر، خیلی گرونه. | maahee nakhar, kheylee geroone. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `aa9a66f9e9` | ممنون! عصر می‌بینمت. | mamnoon! asr meebeenamet. | A shopping list: Thank you! See you this evening. |  |
+| `2ae2bee850` | سلام! الان توی شیرازم. | salaam! alaan tooye sheeraazam. | A message from Shiraz: Hi! I'm in Shiraz now. |  |
+| `e6a4b54906` | اولین باره میام اینجا. خیلی قشنگه. | avvaleen baare miyaam eenjaa. kheylee ghashange. | A message from Shiraz: This is my first time here, and it's very beautiful. |  |
+| `8640de6c6a` | دیروز رفتم موزه. | deerooz raftam mooze. | A message from Shiraz: Yesterday I went to the museum. |  |
+| `05ae89ba4e` | غذا خیلی خوشمزه‌ست و ارزونه. | ghazaa kheylee khoshmazast o arzoone. | A message from Shiraz: The food is very good, and it's cheap. |  |
+| `86c727d6e7` | فردا بارون میاد، برای همین توی هتل می‌مونم. | fardaa baaroon miyaad, baraaye hameen tooye hotel meemoonam. | A message from Shiraz: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `5435d2f41e` | دلم برات تنگ شده! | delam baraat tang shode! | A message from Shiraz: I miss you! |  |
+| `b41202755a` | سلام عزیزم! امروز چطوری؟ | salaam azeezam! emrooz chetoree? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `e9a89fcde2` | مامانت میگه تب داری. | maamaanet meege tab daaree. | A message from Grandma: Your mum says you have a fever. |  |
+| `23bc1bd715` | چای بخور و خیلی بخواب. | chaay bokhor o kheylee bekhaab. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `410a66f971` | فردا نرو سرِ کار. | fardaa naro sare kaar. | A message from Grandma: Don't go to work tomorrow. |  |
+| `70c37037bf` | برات دعا می‌کنم. | baraat do'aa meekonam. | A message from Grandma: I'm praying for you. |  |
+| `3acfe68645` | زود خوب شو! خدا خیرت بده! | zood khoob sho! khodaa kheyret bede! | A message from Grandma: Get well soon. God bless you! |  |
+| `cc16146bf0` | یه روز سارا رفت بازار. | ye rooz saaraa raft baazaar. | The lost wallet: One day Sara went to the market. |  |
+| `4382ef6128` | یهو گفت: "کیفِ پولم کجاست؟" | yeho goft: "keefe poolam kojaast?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `34650636e4` | خیلی نگران بود. | kheylee negaraan bood. | The lost wallet: She was very worried. |  |
+| `3e93ecc9e2` | یه آقا گفت: "این کیفِ پولِ شماست؟" | ye aaghaa goft: "een keefe poole shomaast?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `f780a8ba62` | سارا گفت: "بله! ممنون!" | saaraa goft: "bale! mamnoon!" | The lost wallet: “Yes! Thank you!” said Sara. |  |
+| `ced2b16cdc` | آخرش خوشحال بود. "خدا رو شکر!" | aakharesh khoshhaal bood. "khodaa ro shokr!" | The lost wallet: In the end she was happy. “Thank God!” |  |

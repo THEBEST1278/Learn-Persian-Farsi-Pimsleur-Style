@@ -21,6 +21,7 @@
   // Every word of the course and how it is said: word guide, word guide, ... in the order of the alphabet.
   const WORDS = {};
   for (const pair of `
+باز baaz, عزیزم azeezam, مامانت maamaanet, میگه meege, بخواب bekhaab, بخور bokhor, نرو naro, اتوبوسم otoboosam, پولم poolam, گفت goft, برو boro, تخم‌مرغ tokhmemorgh, داریم daareem, نخر nakhar, شیرازم sheeraazam,
 آب aab, آبی aabee, آب‌های aabhaaye, آجیل aajeel, آخرش aakharesh, آخرِ aakhare, آدرس aadres, آدم aadam,
 آرشه aarashe, آره aare, آروم aaroom, آروم‌تر aaroomtar, آسانسور aasaansor, آسون aasoon, آش aash, آشنا aashnaa,
 آشپز aashpaz, آشپزخونه aashpazkhoone, آشپزخونه‌ست aashpazkhoonast, آشپزی aashpazee, آفتابیه aaftaabeeye,
@@ -305,7 +306,8 @@
 
     // The pronunciation guide: one unit per word.
     romanize(text) {
-      return NORM(text).replace(WORD, word).replace(/،/g, ',').replace(/؟/g, '?').replace(/؛/g, ';').replace(/۔/g, '.').replace(/[“”«»]/g, '"');
+      return NORM(text).replace(WORD, word).replace(/،/g, ',').replace(/؟/g, '?').replace(/؛/g, ';').replace(/۔/g, '.').replace(/[“”«»]/g, '"')
+        .replace(/khodaa ro shekar/g, 'khodaa ro shokr'); // شکر is shekar, sugar, and shokr, thanks
     },
     // The key of a word's own recording and meaning: the word itself, with any mark it has.
     wordKey(text, from, to) {

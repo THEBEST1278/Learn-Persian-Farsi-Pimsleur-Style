@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1136 recorded so far.
+For a man: these are the forms a man says. 0 of 1151 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -793,7 +793,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5ca9f6aa3c` | براتون دعا می‌کنم. | baraatoon do'aa meekonam. | I'll pray for you |  |
 | `1e78ca5788` | دعا می‌کنم. | do'aa meekonam. | part of: I'll pray for you |  |
 | `f3d518b7a1` | دعا | do'aa | example in the note for: I'll pray for you |  |
-| `fb9892f278` | خدا رو شکر. | khodaa ro shekar. | thank God |  |
+| `fb9892f278` | خدا رو شکر. | khodaa ro shokr. | thank God |  |
 | `aebc238ca1` | ایشالا. | eeshaalaa. | God willing |  |
 | `adb926ceeb` | یکشنبه‌ها می‌رم کلیسا. | yekshanbehaa meeram keleesaa. | I go to church on Sundays |  |
 | `3f44383200` | می‌رم کلیسا. | meeram keleesaa. | part of: I go to church on Sundays |  |
@@ -1331,3 +1331,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `52c675db7d` | بچّه | bachche | example for بّ: a child |  |
 | `e6b33cc5ba` | تنوین | tanveen | name of ـاً (letter) |  |
 | `aa09671e4b` | لطفاً | lotfan | example for ـاً: please |  |
+
+## Short texts
+
+| File name | Persian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `fc30c6605b` | باز | baaz | Signs in town: Open |  |
+| `5cba0d24cc` | امروز بسته‌ست | emrooz bastast | Signs in town: Closed today |  |
+| `bb3932300e` | خروجی | khoroojee | Signs in town: Exit |  |
+| `3022b4d17c` | دستشویی | dastshooyee | Signs in town: Toilet |  |
+| `de0f97127d` | سلام! ببخشید، دیر کردم. | salaam! bebakhsheed, deer kardam. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `ac22b61289` | خیلی بارون میاد. | kheylee baaroon miyaad. | A friend who's late: It's raining a lot. |  |
+| `b22ebc7f3d` | توی اتوبوسم. | tooye otoboosam. | A friend who's late: I'm on the bus. |  |
+| `9ea274219c` | ده دقیقه‌ی دیگه میام کافه. | dah dagheegheye deege miyaam kaafe. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `c7d6df2dd8` | خیلی گرسنمه! می‌بینمت! | kheylee gorosname! meebeenamet! | A friend who's late: I'm very hungry! See you soon! |  |
+| `cc16146bf0` | یه روز سارا رفت بازار. | ye rooz saaraa raft baazaar. | The lost wallet: One day Sara went to the market. |  |
+| `4382ef6128` | یهو گفت: "کیفِ پولم کجاست؟" | yeho goft: "keefe poolam kojaast?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `34650636e4` | خیلی نگران بود. | kheylee negaraan bood. | The lost wallet: She was very worried. |  |
+| `3e93ecc9e2` | یه آقا گفت: "این کیفِ پولِ شماست؟" | ye aaghaa goft: "een keefe poole shomaast?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `f780a8ba62` | سارا گفت: "بله! ممنون!" | saaraa goft: "bale! mamnoon!" | The lost wallet: “Yes! Thank you!” said Sara. |  |
+| `ced2b16cdc` | آخرش خوشحال بود. "خدا رو شکر!" | aakharesh khoshhaal bood. "khodaa ro shokr!" | The lost wallet: In the end she was happy. “Thank God!” |  |

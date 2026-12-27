@@ -445,7 +445,7 @@ return {
   "شو": L("become! (to a friend)", []),
   "شود": L("becomes (written)", ["will"]),
   "شوهرم": L("my husband", ["husband"]),
-  "شکر": L("sugar", ["sugar"]),
+  "شکر": L("sugar (shekar); thanks (shokr)", ["sugar", "thank"]),
   "شیر": L("milk; a lion", ["milk"]),
   "شیراز": L("Shiraz", ["shiraz"]),
   "شیرشو": L("her milk (as the object)", ["milk"]),
@@ -863,3 +863,24 @@ return {
   "یکی": L("one, someone", ["one"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "باز": { en: "open", match: ["open"] },
+  "اتوبوسم": { en: "(I'm on) the bus", match: ["the bus"] },
+  "برو": { en: "go!", match: ["go"] },
+  "تخم‌مرغ": { en: "eggs", match: ["eggs"] },
+  "داریم": { en: "we have (لازم داریم: we need)", match: [] },
+  "نخر": { en: "don't buy", match: ["don't buy"] },
+  "شیرازم": { en: "(I'm in) Shiraz", match: ["shiraz"] },
+  "عزیزم": { en: "my dear", match: ["my dear"] },
+  "مامانت": { en: "your mum", match: ["your mum"] },
+  "میگه": { en: "(he, she) says", match: ["says"] },
+  "بخور": { en: "eat!, drink!", match: ["drink"] },
+  "بخواب": { en: "sleep!", match: ["sleep"] },
+  "نرو": { en: "don't go", match: ["don't go"] },
+  "سرِ": { en: "at, to (سرِ کار: to work)", match: ["to"] },
+  "گفت": { en: "said", match: ["said"] },
+  "پولم": { en: "my money (کیفِ پولم: my wallet)", match: [] },
+  "پولِ": { en: "money (کیفِ پولِ شما: your wallet)", match: [] },
+});
